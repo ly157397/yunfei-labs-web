@@ -1,0 +1,185 @@
+(function () {
+  "use strict";
+
+  var EMAIL = "founder@yunfeigroup.xyz";
+
+  function ready(fn) {
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", fn);
+    } else {
+      fn();
+    }
+  }
+
+  function setupSwitcher() {
+    var root = document.querySelector("[data-switcher]");
+    if (!root) return;
+
+    var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+    var panels = Array.prototype.slice.call(root.querySelectorAll('[role="tabpanel"]'));
+
+    function activate(tab) {
+      tabs.forEach(function (item) {
+        var selected = item === tab;
+        item.classList.toggle("is-active", selected);
+        item.setAttribute("aria-selected", selected ? "true" : "false");
+        item.tabIndex = selected ? 0 : -1;
+      });
+      panels.forEach(function (panel) {
+        var match = panel.getAttribute("aria-labelledby") === tab.id;
+        panel.classList.toggle("is-active", match);
+        panel.hidden = !match;
+      });
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.tabIndex = index === 0 ? 0 : -1;
+      tab.addEventListener("click", function () {
+        activate(tab);
+      });
+      tab.addEventListener("keydown", function (event) {
+        var next = index;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].focus();
+        activate(tabs[next]);
+      });
+    });
+  }
+
+  function selectedTracks() {
+    return Array.prototype.slice
+      .call(document.querySelectorAll(".pill[aria-pressed='true']"))
+      .map(function (pill) {
+        return pill.getAttribute("data-track");
+      });
+  }
+
+  function buildMailto(tracks) {
+    var subject = tracks.length
+      ? "Yunfei Labs inquiry — " + tracks.join(", ")
+      : "Yunfei Labs inquiry";
+    var body = [
+      "Hello Yunfei Labs,",
+      "",
+      "I would like to discuss a lab partnership.",
+      tracks.length ? "Tracks: " + tracks.join(", ") : "Tracks: general inquiry",
+      "",
+      "Project context:",
+      "",
+    ].join("\n");
+    return (
+      "mailto:" +
+      EMAIL +
+      "?subject=" +
+      encodeURIComponent(subject) +
+      "&body=" +
+      encodeURIComponent(body)
+    );
+  }
+
+  function setupInquiry() {
+    var pills = Array.prototype.slice.call(document.querySelectorAll(".pill"));
+    var mail = document.getElementById("inquiry-mail");
+    var preview = document.getElementById("inquiry-preview");
+    var copyBtn = document.getElementById("copy-email");
+    var status = document.getElementById("copy-status");
+    if (!mail || !preview) return;
+
+    function refresh() {
+      var tracks = selectedTracks();
+      mail.setAttribute("href", buildMailto(tracks));
+      preview.textContent = tracks.length
+        ? "Selected · " + tracks.join(" · ")
+        : "No track selected · general lab inquiry";
+    }
+
+    pills.forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        var pressed = pill.getAttribute("aria-pressed") === "true";
+        pill.setAttribute("aria-pressed", pressed ? "false" : "true");
+        pill.classList.toggle("is-active", !pressed);
+        refresh();
+      });
+    });
+
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        var done = function () {
+          if (status) status.textContent = "Copied " + EMAIL;
+          copyBtn.textContent = "Copied";
+          window.setTimeout(function () {
+            copyBtn.textContent = "Copy email";
+            if (status) status.textContent = "";
+          }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(done).catch(function () {
+            fallbackCopy(EMAIL, done);
+          });
+        } else {
+          fallbackCopy(EMAIL, done);
+        }
+      });
+    }
+
+    refresh();
+  }
+
+  function fallbackCopy(text, done) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "absolute";
+    area.style.left = "-9999px";
+    document.body.appendChild(area);
+    area.select();
+    try {
+      document.execCommand("copy");
+    } catch (err) {
+      /* ignore */
+    }
+    document.body.removeChild(area);
+    done();
+  }
+
+  function setupTelemetry() {
+    var log = document.getElementById("telemetry-log");
+    if (!log) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var events = [
+      ["intent", "policy accepted · dry-run mode"],
+      ["agent", "plan drafted · awaiting guard check"],
+      ["guard", "entry held · filter not aligned"],
+      ["router", "maker quote staged · post-only"],
+      ["review", "operator gate open · no live route"],
+      ["telemetry", "event persisted · architectural preview"],
+    ];
+    var index = 0;
+
+    window.setInterval(function () {
+      index = (index + 1) % events.length;
+      var item = document.createElement("li");
+      var key = document.createElement("span");
+      key.className = "t-k";
+      key.textContent = events[index][0];
+      item.appendChild(key);
+      item.appendChild(document.createTextNode(" " + events[index][1]));
+      log.appendChild(item);
+      while (log.children.length > 4) {
+        log.removeChild(log.firstElementChild);
+      }
+    }, 2400);
+  }
+
+  ready(function () {
+    setupSwitcher();
+    setupInquiry();
+    setupTelemetry();
+  });
+})();

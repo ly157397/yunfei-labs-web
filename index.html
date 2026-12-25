@@ -3,40 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yunfei Labs — AI &amp; Quantitative Research Lab of Yunfei Group</title>
-  <meta name="description" content="Yunfei Labs is the AI and quantitative research lab under Yunfei Group, building autonomous agent execution systems, quantitative market-making and risk engines, and agent research tooling.">
-  <meta name="theme-color" content="#0b0f14">
+  <title>Yunfei Labs — AI Agents &amp; Quantitative Systems</title>
+  <meta name="description" content="Yunfei Labs is the AI and quantitative research lab of Yunfei Group. We design autonomous agents, quantitative execution and risk infrastructure, and real-time market intelligence systems.">
+  <meta name="theme-color" content="#070b10">
   <link rel="canonical" href="https://yunfeilabs.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yunfei Labs">
-  <meta property="og:title" content="Yunfei Labs — AI &amp; Quantitative Research Lab of Yunfei Group">
-  <meta property="og:description" content="Autonomous agent execution systems, quantitative market-making and risk engines, and AI agent research tooling.">
+  <meta property="og:title" content="Yunfei Labs — AI Agents &amp; Quantitative Systems">
+  <meta property="og:description" content="The AI and quantitative research lab of Yunfei Group. Autonomous agents, execution and risk infrastructure, and real-time market intelligence.">
   <meta property="og:url" content="https://yunfeilabs.com/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Yunfei Labs — AI &amp; Quantitative Research Lab of Yunfei Group">
-  <meta name="twitter:description" content="Autonomous agent execution systems, quantitative market-making and risk engines, and AI agent research tooling.">
+  <meta name="twitter:title" content="Yunfei Labs — AI Agents &amp; Quantitative Systems">
+  <meta name="twitter:description" content="The AI and quantitative research lab of Yunfei Group. Autonomous agents, execution and risk infrastructure, and real-time market intelligence.">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+  <div class="bg-scan" aria-hidden="true"></div>
+
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Yunfei Labs home">
-        <img src="favicon.svg" width="28" height="28" alt="">
-        <span>Yunfei Labs</span>
+        <img src="favicon.svg" width="30" height="30" alt="">
+        <span class="brand-text">
+          <strong>Yunfei Labs</strong>
+          <em>Research Lab</em>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#focus">Focus</a>
-        <a href="#products">Products</a>
-        <a href="#research">Research</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-parent" href="https://yunfeigroup.xyz">Yunfei Group ↗</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#builds">Builds</a>
+        <a href="#group">Group</a>
+        <a href="#partner">Partner</a>
       </nav>
-      <a class="btn btn-ghost btn-sm nav-cta" href="mailto:founder@yunfeigroup.xyz">Email us</a>
+      <div class="nav-actions">
+        <a class="nav-parent" href="https://yunfeigroup.xyz">Yunfei Group</a>
+        <a class="btn btn-primary btn-sm" href="#partner">Partner With the Lab</a>
+      </div>
     </div>
   </header>
 
@@ -44,187 +54,363 @@
     <section class="hero" id="top">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> lab</p>
-          <h1>AI &amp; Quantitative Research for Autonomous Execution</h1>
-          <p class="lede">Yunfei Labs is the product and research lab under <a href="https://yunfeigroup.xyz">Yunfei Group</a>. We build autonomous AI execution systems, quantitative market-making and risk engines, and the agent tooling used to research, test, and operate them — offline first, before anything touches a live venue.</p>
+          <p class="eyebrow">
+            <span class="pulse" aria-hidden="true"></span>
+            Yunfei Labs · AI &amp; Quantitative Research Lab of
+            <a href="https://yunfeigroup.xyz">Yunfei Group</a>
+          </p>
+          <h1>AI Agents &amp; Quantitative Systems, engineered to be inspected.</h1>
+          <p class="lede">
+            We design autonomous agent workflows, maker-first execution and risk infrastructure, and real-time market intelligence for technical founders, Web3 teams, and global operators who need systems they can dry-run, audit, and operate.
+          </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#products">See our products</a>
+            <a class="btn btn-primary" href="#partner">Partner With the Lab</a>
             <a class="btn btn-ghost" href="https://yunfeigroup.xyz">Visit Yunfei Group</a>
           </div>
-          <ul class="hero-meta" aria-label="Lab facts">
-            <li><span class="k">Parent</span> Yunfei Group</li>
-            <li><span class="k">Flagship</span> rise-maker-agent</li>
-            <li><span class="k">License</span> MIT</li>
-            <li><span class="k">Demo</span> offline paper exchange</li>
+          <ul class="hero-chips" aria-label="Lab operating principles">
+            <li>Dry-run first</li>
+            <li>Deterministic guards</li>
+            <li>Structured telemetry</li>
+            <li>Human-reviewable agents</li>
           </ul>
         </div>
 
-        <aside class="terminal" aria-label="Offline dry-run telemetry preview">
-          <div class="terminal-bar">
-            <span></span><span></span><span></span>
-            <p>yunfei-labs · agent dry-run</p>
+        <aside class="hero-stage" aria-label="Architectural preview of the lab control plane">
+          <div class="stage-chrome">
+            <div class="stage-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p>lab control plane · architectural preview <span class="swipe-hint">Swipe to inspect</span></p>
+            <span class="stage-badge">simulated events</span>
           </div>
-          <pre class="terminal-body"><code><span class="prompt">$</span> python -m rise_maker_agent.cli --dry-run
-offline paper exchange, no network
-<span class="dim">{"event": "entry_blocked", "market": "DEMO-A", "reason": "rsi_overbought"}</span>
-<span class="dim">{"event": "entry_placed", "market": "DEMO-A", "route": "post_only"}</span>
-<span class="dim">{"event": "entry_cancelled", "reason": "unfilled_timeout"}</span>
-<span class="ok">{"event": "summary", "fills": "paper_only"}</span></code></pre>
+          <div class="stage-body">
+            <svg class="arch-svg hero-arch" viewBox="0 0 640 280" role="img" aria-labelledby="hero-arch-title">
+              <title id="hero-arch-title">Stylized architecture from intent through agents, risk guards, routing, and telemetry</title>
+              <defs>
+                <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#6ee7d8" stop-opacity="0.15"/>
+                  <stop offset="50%" stop-color="#6ee7d8" stop-opacity="0.85"/>
+                  <stop offset="100%" stop-color="#9bb7ff" stop-opacity="0.35"/>
+                </linearGradient>
+              </defs>
+              <path class="wire" d="M92 140 H168"/>
+              <path class="wire" d="M248 140 H324"/>
+              <path class="wire" d="M404 140 H480"/>
+              <path class="wire wire-soft" d="M208 108 C208 62, 432 62, 432 108"/>
+              <path class="wire wire-soft" d="M208 172 C208 228, 432 228, 432 172"/>
+              <circle class="packet" r="3.5">
+                <animateMotion dur="3.6s" repeatCount="indefinite" path="M92 140 H168 H248 H324 H404 H480"/>
+              </circle>
+              <circle class="packet packet-delay" r="3">
+                <animateMotion dur="4.4s" begin="1.2s" repeatCount="indefinite" path="M208 108 C208 62, 432 62, 432 108"/>
+              </circle>
+
+              <g class="node">
+                <rect x="24" y="108" width="68" height="64" rx="12"/>
+                <text x="58" y="136">Intent</text>
+                <text class="node-sub" x="58" y="154">policy</text>
+              </g>
+              <g class="node node-accent">
+                <rect x="168" y="108" width="80" height="64" rx="12"/>
+                <text x="208" y="136">Agents</text>
+                <text class="node-sub" x="208" y="154">plan / act</text>
+              </g>
+              <g class="node">
+                <rect x="324" y="108" width="80" height="64" rx="12"/>
+                <text x="364" y="136">Guards</text>
+                <text class="node-sub" x="364" y="154">risk kernel</text>
+              </g>
+              <g class="node">
+                <rect x="480" y="108" width="80" height="64" rx="12"/>
+                <text x="520" y="136">Router</text>
+                <text class="node-sub" x="520" y="154">maker path</text>
+              </g>
+              <g class="node node-ghost">
+                <rect x="248" y="28" width="144" height="40" rx="10"/>
+                <text x="320" y="53">Review gate</text>
+              </g>
+              <g class="node node-ghost">
+                <rect x="248" y="212" width="144" height="40" rx="10"/>
+                <text x="320" y="237">Telemetry bus</text>
+              </g>
+            </svg>
+
+            <div class="telemetry" aria-live="polite">
+              <div class="telemetry-head">
+                <span>event stream</span>
+                <span>preview only · not live trading</span>
+              </div>
+              <ol class="telemetry-log" id="telemetry-log">
+                <li><span class="t-k">intent</span> policy accepted · dry-run mode</li>
+                <li><span class="t-k">agent</span> plan drafted · awaiting guard check</li>
+                <li><span class="t-k">guard</span> entry held · filter not aligned</li>
+                <li><span class="t-k">router</span> maker quote staged · post-only</li>
+              </ol>
+            </div>
+          </div>
         </aside>
       </div>
     </section>
 
-    <section class="section" id="focus">
+    <section class="section" id="architecture">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Focus</p>
-          <h2>What the lab works on</h2>
-          <p>Three research tracks connect agent reasoning to safe, inspectable execution in digital asset markets.</p>
+          <p class="eyebrow">Architecture</p>
+          <h2>Three tracks. One inspectable control plane.</h2>
+          <p>Switch between the lab’s core capability tracks. Each view is an architectural preview of how work is structured — not a live performance claim.</p>
         </div>
-        <div class="cards">
-          <article class="card">
-            <p class="card-index">01</p>
-            <h3>Autonomous AI Execution Systems</h3>
-            <p>Agent workflows that draft, review, and operate trading logic, with every action routed through explicit rules, dry-run modes, and structured telemetry instead of opaque decisions.</p>
+
+        <div class="switcher" data-switcher>
+          <div class="switcher-tabs" role="tablist" aria-label="Capability tracks">
+            <button class="switcher-tab is-active" type="button" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="true">
+              <span class="tab-k">01</span>
+              Autonomous AI Agents &amp; Workflows
+            </button>
+            <button class="switcher-tab" type="button" role="tab" id="tab-quant" aria-controls="panel-quant" aria-selected="false">
+              <span class="tab-k">02</span>
+              Quantitative Execution &amp; Risk
+            </button>
+            <button class="switcher-tab" type="button" role="tab" id="tab-intel" aria-controls="panel-intel" aria-selected="false">
+              <span class="tab-k">03</span>
+              Real-Time Market &amp; Web3 Intelligence
+            </button>
+          </div>
+
+          <div class="switcher-panel is-active" role="tabpanel" id="panel-agents" aria-labelledby="tab-agents">
+            <div class="panel-copy">
+              <p class="panel-kicker">Track 01</p>
+              <h3>Autonomous AI Agents &amp; Workflows</h3>
+              <p>Agent loops that draft, review, and operate technical work under explicit policy. Every action is staged, logged, and available for human review before it can affect a live system.</p>
+              <ul class="highlights">
+                <li>
+                  <strong>Planner / actor split</strong>
+                  <span>Separate intent, tool use, and execution so a plan can be inspected before anything runs.</span>
+                </li>
+                <li>
+                  <strong>Review gates</strong>
+                  <span>High-impact steps pause for policy checks, dry-run confirmation, or operator approval.</span>
+                </li>
+                <li>
+                  <strong>Workflow telemetry</strong>
+                  <span>Each hop emits a structured event: drafted, blocked, approved, executed, or rolled back.</span>
+                </li>
+              </ul>
+            </div>
+            <figure class="panel-diagram">
+              <figcaption>Agent workflow · architectural flow <span class="swipe-hint">Swipe to inspect</span></figcaption>
+              <svg class="arch-svg" viewBox="0 0 560 320" role="img" aria-label="Agent workflow from intent to review gate and telemetry">
+                <path class="wire" d="M80 70 H200"/>
+                <path class="wire" d="M280 70 H400"/>
+                <path class="wire" d="M240 98 V150"/>
+                <path class="wire" d="M240 198 V250"/>
+                <path class="wire" d="M280 278 H400"/>
+                <path class="wire wire-soft" d="M440 98 V250"/>
+                <g class="node"><rect x="20" y="46" width="60" height="48" rx="10"/><text x="50" y="75">Intent</text></g>
+                <g class="node node-accent"><rect x="200" y="46" width="80" height="48" rx="10"/><text x="240" y="75">Planner</text></g>
+                <g class="node"><rect x="400" y="46" width="80" height="48" rx="10"/><text x="440" y="75">Tools</text></g>
+                <g class="node"><rect x="196" y="150" width="88" height="48" rx="10"/><text x="240" y="179">Review</text></g>
+                <g class="node node-accent"><rect x="188" y="250" width="104" height="48" rx="10"/><text x="240" y="279">Actor</text></g>
+                <g class="node node-ghost"><rect x="400" y="250" width="100" height="48" rx="10"/><text x="450" y="279">Telemetry</text></g>
+              </svg>
+            </figure>
+          </div>
+
+          <div class="switcher-panel" role="tabpanel" id="panel-quant" aria-labelledby="tab-quant" hidden>
+            <div class="panel-copy">
+              <p class="panel-kicker">Track 02</p>
+              <h3>Quantitative Execution &amp; Risk Infrastructure</h3>
+              <p>Maker-first routing, deterministic risk guards, and order-scoped accounting. The path from signal to fill is designed so every block, cancel, and reconcile step can be explained after the fact.</p>
+              <ul class="highlights">
+                <li>
+                  <strong>Filter before route</strong>
+                  <span>Trend and anti-chase filters decide whether a signal is even eligible for an entry.</span>
+                </li>
+                <li>
+                  <strong>Hard risk kernel</strong>
+                  <span>Equity floors, market isolation, and collision locks sit in front of the order router.</span>
+                </li>
+                <li>
+                  <strong>Scoped reconciliation</strong>
+                  <span>Fills are matched to the engine’s own order IDs, with fee-aware accounting and divergence checks.</span>
+                </li>
+              </ul>
+            </div>
+            <figure class="panel-diagram">
+              <figcaption>Execution path · architectural flow <span class="swipe-hint">Swipe to inspect</span></figcaption>
+              <svg class="arch-svg" viewBox="0 0 560 320" role="img" aria-label="Quantitative path from market data through filters, guards, router, and reconciler">
+                <path class="wire" d="M108 70 H168"/>
+                <path class="wire" d="M248 70 H308"/>
+                <path class="wire" d="M388 70 H448"/>
+                <path class="wire" d="M208 94 V150"/>
+                <path class="wire" d="M348 94 V150"/>
+                <path class="wire" d="M488 94 V214"/>
+                <path class="wire" d="M208 198 V274 H300"/>
+                <path class="wire" d="M348 198 V250"/>
+                <g class="node"><rect x="20" y="46" width="88" height="48" rx="10"/><text x="64" y="75">Market data</text></g>
+                <g class="node"><rect x="168" y="46" width="80" height="48" rx="10"/><text x="208" y="75">Filters</text></g>
+                <g class="node node-accent"><rect x="308" y="46" width="80" height="48" rx="10"/><text x="348" y="75">Guards</text></g>
+                <g class="node"><rect x="448" y="46" width="80" height="48" rx="10"/><text x="488" y="75">Router</text></g>
+                <g class="node node-ghost"><rect x="164" y="150" width="88" height="48" rx="10"/><text x="208" y="179">Dry-run</text></g>
+                <g class="node node-ghost"><rect x="304" y="150" width="88" height="48" rx="10"/><text x="348" y="179">Lifecycle</text></g>
+                <g class="node node-accent"><rect x="300" y="250" width="120" height="48" rx="10"/><text x="360" y="279">Reconciler</text></g>
+                <g class="node"><rect x="444" y="214" width="88" height="48" rx="10"/><text x="488" y="243">Venue</text></g>
+              </svg>
+            </figure>
+          </div>
+
+          <div class="switcher-panel" role="tabpanel" id="panel-intel" aria-labelledby="tab-intel" hidden>
+            <div class="panel-copy">
+              <p class="panel-kicker">Track 03</p>
+              <h3>Real-Time Market &amp; Web3 Intelligence</h3>
+              <p>Pipelines that normalize market and on-chain signals into operator-facing views. The emphasis is on freshness, provenance, and alerting — not on presenting fabricated performance numbers.</p>
+              <ul class="highlights">
+                <li>
+                  <strong>Feed normalization</strong>
+                  <span>Heterogeneous market and Web3 inputs are shaped into a common event schema.</span>
+                </li>
+                <li>
+                  <strong>Feature extraction</strong>
+                  <span>Windows, spreads, inventory, and regime markers are computed for monitoring, not for opaque scores.</span>
+                </li>
+                <li>
+                  <strong>Operator dashboards</strong>
+                  <span>Live-feeling views surface state, exceptions, and audit trails for the people running the system.</span>
+                </li>
+              </ul>
+            </div>
+            <figure class="panel-diagram">
+              <figcaption>Intelligence path · architectural flow <span class="swipe-hint">Swipe to inspect</span></figcaption>
+              <svg class="arch-svg" viewBox="0 0 560 320" role="img" aria-label="Intelligence path from feeds through normalization, features, alerts, and dashboards">
+                <path class="wire" d="M108 78 H142 V162 H176"/>
+                <path class="wire" d="M108 162 H176"/>
+                <path class="wire" d="M108 246 H142 V162 H176"/>
+                <path class="wire" d="M264 162 H324"/>
+                <path class="wire" d="M404 162 H464"/>
+                <path class="wire wire-soft" d="M364 186 V226 H492 V250"/>
+                <g class="node"><rect x="20" y="54" width="88" height="48" rx="10"/><text x="64" y="83">Market feed</text></g>
+                <g class="node"><rect x="20" y="138" width="88" height="48" rx="10"/><text x="64" y="167">On-chain</text></g>
+                <g class="node"><rect x="20" y="222" width="88" height="48" rx="10"/><text x="64" y="251">Ops events</text></g>
+                <g class="node node-accent"><rect x="176" y="138" width="88" height="48" rx="10"/><text x="220" y="167">Normalize</text></g>
+                <g class="node"><rect x="324" y="138" width="80" height="48" rx="10"/><text x="364" y="167">Features</text></g>
+                <g class="node"><rect x="464" y="138" width="76" height="48" rx="10"/><text x="502" y="167">Alerts</text></g>
+                <g class="node node-ghost"><rect x="444" y="250" width="96" height="48" rx="10"/><text x="492" y="279">Dashboard</text></g>
+              </svg>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="builds">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Flagship builds</p>
+          <h2>Engineering areas the lab actually builds.</h2>
+          <p>Each build is described as a system surface: routing and guards, agent roles, and operator views that a technical team can inspect.</p>
+        </div>
+
+        <div class="builds">
+          <article class="build">
+            <div class="build-visual" aria-hidden="true">
+              <svg viewBox="0 0 280 140">
+                <rect x="16" y="28" width="70" height="36" rx="8"/>
+                <rect x="105" y="28" width="70" height="36" rx="8"/>
+                <rect x="194" y="28" width="70" height="36" rx="8"/>
+                <rect x="60" y="84" width="160" height="32" rx="8"/>
+                <path d="M86 46 H105 M175 46 H194 M140 64 V84"/>
+              </svg>
+            </div>
+            <p class="build-kicker">Build area 01</p>
+            <h3>Autonomous trading &amp; risk-guard engines</h3>
+            <p>Maker-first execution stacks with post-only routing, equity-floor circuit breakers, market isolation, and order-ID-scoped reconciliation. Offline dry-run is the default operating mode before any live venue is considered.</p>
             <ul class="tags">
-              <li>Agent workflows</li>
-              <li>Dry-run first</li>
-              <li>Telemetry</li>
-            </ul>
-          </article>
-          <article class="card">
-            <p class="card-index">02</p>
-            <h3>Quantitative Market-Making &amp; Risk Engines</h3>
-            <p>Maker-first order routing with Post-Only entries and adaptive requoting, paired with deterministic risk guards: equity-floor circuit breakers, market isolation, and order-ID-scoped accounting.</p>
-            <ul class="tags">
-              <li>Post-Only</li>
+              <li>Post-only routing</li>
               <li>Equity floor</li>
-              <li>Reconciliation</li>
+              <li>Fill reconciliation</li>
             </ul>
           </article>
-          <article class="card">
-            <p class="card-index">03</p>
-            <h3>AI Agent Research &amp; Tooling</h3>
-            <p>Tools and test harnesses for evaluating agent behavior: unit-test suites, offline simulators, and line-delimited JSON event logs that make execution behavior easy to inspect and compare.</p>
+
+          <article class="build">
+            <div class="build-visual" aria-hidden="true">
+              <svg viewBox="0 0 280 140">
+                <circle cx="70" cy="70" r="22"/>
+                <circle cx="140" cy="42" r="18"/>
+                <circle cx="140" cy="98" r="18"/>
+                <circle cx="210" cy="70" r="22"/>
+                <path d="M90 62 L122 48 M90 78 L122 92 M158 48 L190 62 M158 92 L190 78"/>
+              </svg>
+            </div>
+            <p class="build-kicker">Build area 02</p>
+            <h3>Multi-agent automation suites</h3>
+            <p>Coordinated agent workflows for research, implementation, review, and operations. Suites are built around role separation, tool permissions, and a reviewable event log rather than a single opaque model call.</p>
             <ul class="tags">
-              <li>Test harnesses</li>
-              <li>Simulators</li>
-              <li>Event logs</li>
+              <li>Role separation</li>
+              <li>Tool permissions</li>
+              <li>Review loops</li>
+            </ul>
+          </article>
+
+          <article class="build">
+            <div class="build-visual" aria-hidden="true">
+              <svg viewBox="0 0 280 140">
+                <rect x="24" y="22" width="232" height="96" rx="10"/>
+                <path d="M44 86 L78 62 L112 74 L148 46 L186 58 L236 38"/>
+                <circle cx="78" cy="62" r="3"/>
+                <circle cx="148" cy="46" r="3"/>
+                <circle cx="236" cy="38" r="3"/>
+              </svg>
+            </div>
+            <p class="build-kicker">Build area 03</p>
+            <h3>Real-time analytics &amp; monitoring dashboards</h3>
+            <p>Operator consoles for market state, agent activity, and risk exceptions. Dashboards are designed to show system health and decision traces, so a founder or desk can see what the stack is doing without reading raw logs.</p>
+            <ul class="tags">
+              <li>State views</li>
+              <li>Exception alerts</li>
+              <li>Audit traces</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="products">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Products</p>
-          <h2>Flagship product: rise-maker-agent</h2>
-          <p>An open-source, dependency-free Python library from Yunfei Group that packages the execution, filtering, risk, and accounting pieces of a multi-strategy perpetuals stack.</p>
-        </div>
-
-        <article class="showcase">
-          <div class="showcase-copy">
-            <div class="showcase-title">
-              <h3>rise-maker-agent</h3>
-              <span class="badge">MIT</span>
-            </div>
-            <p>Autonomous multi-strategy perpetuals execution engine. The CLI defaults to, and only supports, <code>--dry-run</code> on an offline paper exchange, so the demo and the test suite run without network access or credentials.</p>
-            <dl class="facts">
-              <div><dt>License</dt><dd>MIT</dd></div>
-              <div><dt>CI</dt><dd>Python 3.11 and 3.12</dd></div>
-              <div><dt>Tests</dt><dd>67 unit tests</dd></div>
-              <div><dt>Demo</dt><dd>Offline <code>--dry-run</code> simulator</dd></div>
-            </dl>
-            <a class="btn btn-ghost" href="https://yunfeigroup.xyz/#open-source">Details on Yunfei Group</a>
-            <p class="fine">Educational and research use only. Nothing on this site is financial advice. Leveraged perpetuals can lose the full margin.</p>
-          </div>
-          <div class="terminal terminal-tall">
-            <div class="terminal-bar">
-              <span></span><span></span><span></span>
-              <p>quickstart</p>
-            </div>
-            <pre class="terminal-body"><code><span class="prompt">$</span> cd rise-maker-agent
-<span class="prompt">$</span> python3 -m venv .venv &amp;&amp; source .venv/bin/activate
-<span class="prompt">$</span> pip install -e ".[dev]"
-<span class="prompt">$</span> python -m rise_maker_agent.cli --dry-run
-<span class="prompt">$</span> pytest</code></pre>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="research">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Research</p>
-          <h2>From signal to reconciled PnL</h2>
-          <p>Our execution research follows a single, auditable path: strategy signals pass through filters and risk guards before the order router, and fills are reconciled by order ID.</p>
-        </div>
-        <ol class="flow">
-          <li>
-            <span class="flow-k">01</span>
-            <h3>Signals</h3>
-            <p>Trend breakout on 5-minute candles, maker scalper on 1-minute momentum, and a three-tranche resilient maker.</p>
-          </li>
-          <li>
-            <span class="flow-k">02</span>
-            <h3>Filters</h3>
-            <p>ADX(14) and 24h VWAP block chop and misaligned trend entries. RSI(14) and Bollinger Bands block overextended chases.</p>
-          </li>
-          <li>
-            <span class="flow-k">03</span>
-            <h3>Risk guards</h3>
-            <p>Equity-floor guard, protected-market allowlist and denylist, and a collision lock so strategies do not share a market.</p>
-          </li>
-          <li>
-            <span class="flow-k">04</span>
-            <h3>Router</h3>
-            <p>Post-Only maker entries. Protective exits can fall back to IOC. Position lifecycle covers breakeven, profit lock, trailing stop, and time stop.</p>
-          </li>
-          <li>
-            <span class="flow-k">05</span>
-            <h3>Accounting</h3>
-            <p>Fill reconciler matches only the engine’s own order IDs and records PnL net of fees, with a price-based divergence check.</p>
-          </li>
-        </ol>
-
-        <div class="agents">
-          <div>
-            <p class="eyebrow">Agent-Native Engineering</p>
-            <h2>Research carried out with autonomous agents</h2>
-            <p>rise-maker-agent was built with Grok Bot and Grok Build. Yunfei Labs studies how autonomous coding and operational agents can take part in the engineering loop while keeping results testable and reviewable by people.</p>
-          </div>
-          <ul class="agent-list">
-            <li>
-              <h3>Strategy research</h3>
-              <p>Agents help implement and review indicator filters, routing rules, and position lifecycle logic against documented library behavior.</p>
-            </li>
-            <li>
-              <h3>Continuous testing</h3>
-              <p>Continuous integration runs the unit tests and the offline dry-run on Python 3.11 and 3.12 for every change.</p>
-            </li>
-            <li>
-              <h3>Microstructure monitoring</h3>
-              <p>The dry-run emits one JSON telemetry event per line — blocked entries, post-only placements, cancellations, and closes — so behavior can be inspected without a live venue.</p>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="contact">
-      <div class="wrap contact">
+    <section class="section" id="group">
+      <div class="wrap group-band">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Talk to Yunfei Labs</h2>
-          <p>For research collaboration, product questions, or partnerships, write to the founder address below. For the group overview, visit <a href="https://yunfeigroup.xyz">yunfeigroup.xyz</a>.</p>
+          <p class="eyebrow">Parent company</p>
+          <h2>A lab inside Yunfei Group.</h2>
+          <p>Yunfei Labs is the AI and quantitative research lab of <a href="https://yunfeigroup.xyz">Yunfei Group</a>. The group site covers the broader engineering identity; this lab site is where agent systems, execution infrastructure, and market intelligence are presented as research and build work.</p>
         </div>
-        <div class="contact-card">
-          <p class="contact-label">Email</p>
-          <a class="contact-mail" href="mailto:founder@yunfeigroup.xyz">founder@yunfeigroup.xyz</a>
-          <a class="btn btn-primary" href="mailto:founder@yunfeigroup.xyz">Email the founder</a>
+        <div class="group-card">
+          <p class="group-label">Yunfei Group</p>
+          <p class="group-url">yunfeigroup.xyz</p>
+          <p>Autonomous quantitative systems and AI execution agents, operated as the parent engineering company.</p>
+          <a class="btn btn-ghost" href="https://yunfeigroup.xyz">Open Yunfei Group</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="partner">
+      <div class="wrap partner">
+        <div class="partner-copy">
+          <p class="eyebrow">Lab inquiry</p>
+          <h2>Partner With the Lab</h2>
+          <p>Select the tracks that match the work. The inquiry button builds a pre-filled message to the founder address. You can also copy the address directly.</p>
+          <div class="pill-row" role="group" aria-label="Project tracks">
+            <button class="pill" type="button" data-track="AI Agents" aria-pressed="false">AI Agents</button>
+            <button class="pill" type="button" data-track="Quant Execution" aria-pressed="false">Quant Execution</button>
+            <button class="pill" type="button" data-track="Market Intelligence" aria-pressed="false">Market Intelligence</button>
+            <button class="pill" type="button" data-track="Custom Lab Build" aria-pressed="false">Custom Lab Build</button>
+          </div>
+          <p class="fine">Educational and research engineering only. Nothing on this site is financial advice. Leveraged markets can lose the full margin.</p>
+        </div>
+
+        <div class="inquiry-card">
+          <p class="inquiry-label">Founder desk</p>
+          <a class="inquiry-mail" href="mailto:founder@yunfeigroup.xyz">founder@yunfeigroup.xyz</a>
+          <p class="inquiry-preview" id="inquiry-preview">No track selected · general lab inquiry</p>
+          <div class="inquiry-actions">
+            <a class="btn btn-primary" id="inquiry-mail" href="mailto:founder@yunfeigroup.xyz?subject=Yunfei%20Labs%20inquiry">Open pre-filled inquiry</a>
+            <button class="btn btn-ghost" type="button" id="copy-email">Copy email</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
       </div>
     </section>
@@ -232,14 +418,16 @@ offline paper exchange, no network
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <p>© 2026 Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> company. All rights reserved.</p>
+      <p>© 2026 Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> lab.</p>
       <div class="footer-links">
-        <a href="#focus">Focus</a>
-        <a href="#products">Products</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#builds">Builds</a>
         <a href="https://yunfeigroup.xyz">Yunfei Group</a>
         <a href="mailto:founder@yunfeigroup.xyz">founder@yunfeigroup.xyz</a>
       </div>
     </div>
   </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
