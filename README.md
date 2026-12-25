@@ -1,19 +1,20 @@
 # yunfei-labs-web
 
-Product website for **Yunfei Labs**, the AI and quantitative research lab under **Yunfei Group**: [https://yunfeilabs.com](https://yunfeilabs.com).
+Promotional website for **Yunfei Labs**, the AI and quantitative research lab of **Yunfei Group**: [https://yunfeilabs.com](https://yunfeilabs.com).
 
 Group site: [https://yunfeigroup.xyz](https://yunfeigroup.xyz).
 
-This repository is a static site intended for GitHub Pages, published from the root of the `main` branch with the custom domain `yunfeilabs.com` (see the `CNAME` file).
+This repository is a static site published from the root of the `main` branch with the custom domain `yunfeilabs.com` (see the `CNAME` file). No build step is required.
 
 ## Contents
 
 - `index.html` — site markup
 - `styles.css` — styles, no external CDN
+- `app.js` — capability switcher, inquiry pills, and email copy
 - `favicon.svg` — YL monogram
 - `CNAME` — custom domain
 - `robots.txt` — crawler rules
-- `.nojekyll` — serve files as-is on GitHub Pages
+- `.nojekyll` — serve files as-is
 
 ## Local preview
 
