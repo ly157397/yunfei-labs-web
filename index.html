@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yunfei Labs — AI &amp; Quantitative Research Lab of Yunfei Group</title>
+  <meta name="description" content="Yunfei Labs is the AI and quantitative research lab under Yunfei Group, building autonomous agent execution systems, quantitative market-making and risk engines, and agent research tooling.">
+  <meta name="theme-color" content="#0b0f14">
+  <link rel="canonical" href="https://yunfeilabs.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yunfei Labs">
+  <meta property="og:title" content="Yunfei Labs — AI &amp; Quantitative Research Lab of Yunfei Group">
+  <meta property="og:description" content="Autonomous agent execution systems, quantitative market-making and risk engines, and AI agent research tooling.">
+  <meta property="og:url" content="https://yunfeilabs.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Yunfei Labs — AI &amp; Quantitative Research Lab of Yunfei Group">
+  <meta name="twitter:description" content="Autonomous agent execution systems, quantitative market-making and risk engines, and AI agent research tooling.">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Yunfei Labs home">
+        <img src="favicon.svg" width="28" height="28" alt="">
+        <span>Yunfei Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#focus">Focus</a>
+        <a href="#products">Products</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-parent" href="https://yunfeigroup.xyz">Yunfei Group ↗</a>
+      </nav>
+      <a class="btn btn-ghost btn-sm nav-cta" href="mailto:founder@yunfeigroup.xyz">Email us</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> lab</p>
+          <h1>AI &amp; Quantitative Research for Autonomous Execution</h1>
+          <p class="lede">Yunfei Labs is the product and research lab under <a href="https://yunfeigroup.xyz">Yunfei Group</a>. We build autonomous AI execution systems, quantitative market-making and risk engines, and the agent tooling used to research, test, and operate them — offline first, before anything touches a live venue.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#products">See our products</a>
+            <a class="btn btn-ghost" href="https://yunfeigroup.xyz">Visit Yunfei Group</a>
+          </div>
+          <ul class="hero-meta" aria-label="Lab facts">
+            <li><span class="k">Parent</span> Yunfei Group</li>
+            <li><span class="k">Flagship</span> rise-maker-agent</li>
+            <li><span class="k">License</span> MIT</li>
+            <li><span class="k">Demo</span> offline paper exchange</li>
+          </ul>
+        </div>
+
+        <aside class="terminal" aria-label="Offline dry-run telemetry preview">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <p>yunfei-labs · agent dry-run</p>
+          </div>
+          <pre class="terminal-body"><code><span class="prompt">$</span> python -m rise_maker_agent.cli --dry-run
+offline paper exchange, no network
+<span class="dim">{"event": "entry_blocked", "market": "DEMO-A", "reason": "rsi_overbought"}</span>
+<span class="dim">{"event": "entry_placed", "market": "DEMO-A", "route": "post_only"}</span>
+<span class="dim">{"event": "entry_cancelled", "reason": "unfilled_timeout"}</span>
+<span class="ok">{"event": "summary", "fills": "paper_only"}</span></code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="focus">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Focus</p>
+          <h2>What the lab works on</h2>
+          <p>Three research tracks connect agent reasoning to safe, inspectable execution in digital asset markets.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <p class="card-index">01</p>
+            <h3>Autonomous AI Execution Systems</h3>
+            <p>Agent workflows that draft, review, and operate trading logic, with every action routed through explicit rules, dry-run modes, and structured telemetry instead of opaque decisions.</p>
+            <ul class="tags">
+              <li>Agent workflows</li>
+              <li>Dry-run first</li>
+              <li>Telemetry</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-index">02</p>
+            <h3>Quantitative Market-Making &amp; Risk Engines</h3>
+            <p>Maker-first order routing with Post-Only entries and adaptive requoting, paired with deterministic risk guards: equity-floor circuit breakers, market isolation, and order-ID-scoped accounting.</p>
+            <ul class="tags">
+              <li>Post-Only</li>
+              <li>Equity floor</li>
+              <li>Reconciliation</li>
+            </ul>
+          </article>
+          <article class="card">
+            <p class="card-index">03</p>
+            <h3>AI Agent Research &amp; Tooling</h3>
+            <p>Tools and test harnesses for evaluating agent behavior: unit-test suites, offline simulators, and line-delimited JSON event logs that make execution behavior easy to inspect and compare.</p>
+            <ul class="tags">
+              <li>Test harnesses</li>
+              <li>Simulators</li>
+              <li>Event logs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Products</p>
+          <h2>Flagship product: rise-maker-agent</h2>
+          <p>An open-source, dependency-free Python library from Yunfei Group that packages the execution, filtering, risk, and accounting pieces of a multi-strategy perpetuals stack.</p>
+        </div>
+
+        <article class="showcase">
+          <div class="showcase-copy">
+            <div class="showcase-title">
+              <h3>rise-maker-agent</h3>
+              <span class="badge">MIT</span>
+            </div>
+            <p>Autonomous multi-strategy perpetuals execution engine. The CLI defaults to, and only supports, <code>--dry-run</code> on an offline paper exchange, so the demo and the test suite run without network access or credentials.</p>
+            <dl class="facts">
+              <div><dt>License</dt><dd>MIT</dd></div>
+              <div><dt>CI</dt><dd>Python 3.11 and 3.12</dd></div>
+              <div><dt>Tests</dt><dd>67 unit tests</dd></div>
+              <div><dt>Demo</dt><dd>Offline <code>--dry-run</code> simulator</dd></div>
+            </dl>
+            <a class="btn btn-ghost" href="https://yunfeigroup.xyz/#open-source">Details on Yunfei Group</a>
+            <p class="fine">Educational and research use only. Nothing on this site is financial advice. Leveraged perpetuals can lose the full margin.</p>
+          </div>
+          <div class="terminal terminal-tall">
+            <div class="terminal-bar">
+              <span></span><span></span><span></span>
+              <p>quickstart</p>
+            </div>
+            <pre class="terminal-body"><code><span class="prompt">$</span> cd rise-maker-agent
+<span class="prompt">$</span> python3 -m venv .venv &amp;&amp; source .venv/bin/activate
+<span class="prompt">$</span> pip install -e ".[dev]"
+<span class="prompt">$</span> python -m rise_maker_agent.cli --dry-run
+<span class="prompt">$</span> pytest</code></pre>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Research</p>
+          <h2>From signal to reconciled PnL</h2>
+          <p>Our execution research follows a single, auditable path: strategy signals pass through filters and risk guards before the order router, and fills are reconciled by order ID.</p>
+        </div>
+        <ol class="flow">
+          <li>
+            <span class="flow-k">01</span>
+            <h3>Signals</h3>
+            <p>Trend breakout on 5-minute candles, maker scalper on 1-minute momentum, and a three-tranche resilient maker.</p>
+          </li>
+          <li>
+            <span class="flow-k">02</span>
+            <h3>Filters</h3>
+            <p>ADX(14) and 24h VWAP block chop and misaligned trend entries. RSI(14) and Bollinger Bands block overextended chases.</p>
+          </li>
+          <li>
+            <span class="flow-k">03</span>
+            <h3>Risk guards</h3>
+            <p>Equity-floor guard, protected-market allowlist and denylist, and a collision lock so strategies do not share a market.</p>
+          </li>
+          <li>
+            <span class="flow-k">04</span>
+            <h3>Router</h3>
+            <p>Post-Only maker entries. Protective exits can fall back to IOC. Position lifecycle covers breakeven, profit lock, trailing stop, and time stop.</p>
+          </li>
+          <li>
+            <span class="flow-k">05</span>
+            <h3>Accounting</h3>
+            <p>Fill reconciler matches only the engine’s own order IDs and records PnL net of fees, with a price-based divergence check.</p>
+          </li>
+        </ol>
+
+        <div class="agents">
+          <div>
+            <p class="eyebrow">Agent-Native Engineering</p>
+            <h2>Research carried out with autonomous agents</h2>
+            <p>rise-maker-agent was built with Grok Bot and Grok Build. Yunfei Labs studies how autonomous coding and operational agents can take part in the engineering loop while keeping results testable and reviewable by people.</p>
+          </div>
+          <ul class="agent-list">
+            <li>
+              <h3>Strategy research</h3>
+              <p>Agents help implement and review indicator filters, routing rules, and position lifecycle logic against documented library behavior.</p>
+            </li>
+            <li>
+              <h3>Continuous testing</h3>
+              <p>Continuous integration runs the unit tests and the offline dry-run on Python 3.11 and 3.12 for every change.</p>
+            </li>
+            <li>
+              <h3>Microstructure monitoring</h3>
+              <p>The dry-run emits one JSON telemetry event per line — blocked entries, post-only placements, cancellations, and closes — so behavior can be inspected without a live venue.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="wrap contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Talk to Yunfei Labs</h2>
+          <p>For research collaboration, product questions, or partnerships, write to the founder address below. For the group overview, visit <a href="https://yunfeigroup.xyz">yunfeigroup.xyz</a>.</p>
+        </div>
+        <div class="contact-card">
+          <p class="contact-label">Email</p>
+          <a class="contact-mail" href="mailto:founder@yunfeigroup.xyz">founder@yunfeigroup.xyz</a>
+          <a class="btn btn-primary" href="mailto:founder@yunfeigroup.xyz">Email the founder</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© 2026 Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> company. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#focus">Focus</a>
+        <a href="#products">Products</a>
+        <a href="https://yunfeigroup.xyz">Yunfei Group</a>
+        <a href="mailto:founder@yunfeigroup.xyz">founder@yunfeigroup.xyz</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
