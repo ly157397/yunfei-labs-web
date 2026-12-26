@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var EMAIL = "founder@yunfeigroup.xyz";
+  var EMAIL = "founder@yunfeilabs.com";
 
   function ready(fn) {
     if (document.readyState === "loading") {
