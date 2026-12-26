@@ -817,3 +817,5 @@ h3 { font-size: 1.18rem; font-weight: 650; }
 .form-status.is-ok{color:var(--ok)}
 .form-status.is-error{color:#f08a8a}
 .btn[disabled]{opacity:.6;cursor:wait}
+.field-error{display:block;min-height:1em;margin-top:4px;font-size:.82rem;color:#f08a8a}
+[aria-invalid="true"]{border-color:#f08a8a!important;outline:1px solid rgba(240,138,138,.55)}
