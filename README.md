@@ -14,6 +14,8 @@ This repository is a static site published from the root of the `main` branch wi
 - `favicon.svg` — YL monogram
 - `CNAME` — custom domain
 - `robots.txt` — crawler rules
+- `sitemap.xml` — sitemap for search engines
+- `og.png` — 1200×630 social share image (Open Graph / Twitter card)
 - `.nojekyll` — serve files as-is
 
 ## Local preview
