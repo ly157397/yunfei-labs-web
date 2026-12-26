@@ -382,7 +382,7 @@
         <div class="partner-copy">
           <p class="eyebrow">Lab inquiry</p>
           <h2>Partner With the Lab</h2>
-          <p>Select the tracks that match the work. The inquiry button builds a pre-filled message to the founder address. You can also copy the address directly.</p>
+          <p>Select the tracks that match the work, add a short note, and send it right here — no email app needed. You can also copy the address directly.</p>
           <div class="pill-row" role="group" aria-label="Project tracks">
             <button class="pill" type="button" data-track="AI Agents" aria-pressed="false">AI Agents</button>
             <button class="pill" type="button" data-track="Quant Execution" aria-pressed="false">Quant Execution</button>
@@ -396,10 +396,24 @@
           <p class="inquiry-label">Founder desk</p>
           <a class="inquiry-mail" href="mailto:founder@yunfeilabs.com">founder@yunfeilabs.com</a>
           <p class="inquiry-preview" id="inquiry-preview">No track selected · general lab inquiry</p>
-          <div class="inquiry-actions">
-            <a class="btn btn-primary" id="inquiry-mail" href="mailto:founder@yunfeilabs.com?subject=Yunfei%20Labs%20inquiry">Open pre-filled inquiry</a>
-            <button class="btn btn-ghost" type="button" id="copy-email">Copy email</button>
-          </div>
+          <form id="inquiry-form" novalidate>
+            <label class="inquiry-field">Your name
+              <input type="text" name="name" id="inquiry-name" autocomplete="name" placeholder="Alex Chen">
+            </label>
+            <label class="inquiry-field">Email
+              <input type="email" name="email" id="inquiry-email" autocomplete="email" placeholder="alex@company.com">
+            </label>
+            <label class="inquiry-field">Message
+              <textarea name="message" id="inquiry-message" rows="3" placeholder="Project context, timeline, and what done looks like"></textarea>
+            </label>
+            <input type="text" name="_honey" id="inquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <div class="inquiry-actions">
+              <button class="btn btn-primary" type="submit" id="inquiry-submit">Send inquiry</button>
+              <a class="btn btn-ghost" id="inquiry-mail" href="mailto:founder@yunfeilabs.com?subject=Yunfei%20Labs%20inquiry">Open email draft</a>
+              <button class="btn btn-ghost" type="button" id="copy-email">Copy email</button>
+            </div>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
           <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
       </div>

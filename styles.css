@@ -809,3 +809,11 @@ h3 { font-size: 1.18rem; font-weight: 650; }
 @media (max-width: 420px) {
   .brand-text em { display: none; }
 }
+
+.inquiry-field{display:block;margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.inquiry-field input,.inquiry-field textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;border:1px solid var(--line-strong);border-radius:12px;background:rgba(255,255,255,.02);color:var(--text);padding:11px 12px;font:inherit}
+.inquiry-field textarea{resize:vertical}
+.form-status{min-height:1.2em;margin:12px 0 0;color:var(--muted);font-size:.88rem}
+.form-status.is-ok{color:var(--ok)}
+.form-status.is-error{color:#f08a8a}
+.btn[disabled]{opacity:.6;cursor:wait}

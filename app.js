@@ -127,6 +127,45 @@
       });
     }
 
+    var form = document.getElementById("inquiry-form");
+    if (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var tracks = selectedTracks();
+        var subject = tracks.length ? "Yunfei Labs inquiry — " + tracks.join(", ") : "Yunfei Labs inquiry";
+        var fstatus = document.getElementById("form-status");
+        var submitBtn = document.getElementById("inquiry-submit");
+        function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ""; }
+        var payload = {
+          name: val("inquiry-name"),
+          email: val("inquiry-email"),
+          service: tracks.length ? tracks.join(", ") : "General lab inquiry",
+          message: val("inquiry-message"),
+          _subject: subject,
+          _template: "table",
+          _captcha: "false",
+          _honey: val("inquiry-honey")
+        };
+        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "Sending…"; }
+        if (fstatus) { fstatus.className = "form-status"; fstatus.textContent = "Sending your inquiry…"; }
+        fetch("https://formsubmit.co/ajax/" + EMAIL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        }).then(function () {
+          if (fstatus) { fstatus.className = "form-status is-ok"; fstatus.textContent = "Inquiry sent. We reply from " + EMAIL + "."; }
+          form.reset();
+        }).catch(function () {
+          if (fstatus) { fstatus.className = "form-status is-error"; fstatus.textContent = "Sending failed. Please email " + EMAIL + " directly, or use Copy email / Open email draft."; }
+        }).finally(function () {
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Send inquiry"; }
+        });
+      });
+    }
+
     refresh();
   }
 
