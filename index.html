@@ -29,7 +29,6 @@
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
-  <div class="bg-scan" aria-hidden="true"></div>
 
   <a class="skip" href="#main">Skip to content</a>
 
@@ -43,14 +42,13 @@
         </span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#architecture">Architecture</a>
-        <a href="#builds">Builds</a>
+        <a href="#architecture">Tracks</a>
+        <a href="#proof">Proof</a>
         <a href="#group">Group</a>
-        <a href="#partner">Partner</a>
       </nav>
       <div class="nav-actions">
         <a class="nav-parent" href="https://yunfeigroup.xyz">Yunfei Group</a>
-        <a class="btn btn-primary btn-sm" href="#partner">Partner With the Lab</a>
+        <a class="btn btn-primary btn-sm" href="#partner">Partner</a>
       </div>
     </div>
   </header>
@@ -70,7 +68,7 @@
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#partner">Partner With the Lab</a>
-            <a class="btn btn-ghost" href="https://yunfeigroup.xyz">Visit Yunfei Group</a>
+            <a class="btn btn-ghost" href="#proof">See open-source proof</a>
           </div>
           <ul class="hero-chips" aria-label="Lab operating principles">
             <li>Dry-run first</li>
@@ -304,73 +302,49 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="builds">
+    <section class="section section-alt" id="proof">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Flagship builds</p>
-          <h2>Engineering areas the lab actually builds.</h2>
-          <p>Each build is described as a system surface: routing and guards, agent roles, and operator views that a technical team can inspect.</p>
+          <p class="eyebrow">Proof, not promises</p>
+          <h2>Inspect the work before you partner.</h2>
+          <p>The lab publishes what it can and labels the rest as architectural preview. No performance claims, no fabricated dashboards — code, tests, and dry-run paths you can check.</p>
         </div>
 
         <div class="builds">
           <article class="build">
-            <div class="build-visual" aria-hidden="true">
-              <svg viewBox="0 0 280 140">
-                <rect x="16" y="28" width="70" height="36" rx="8"/>
-                <rect x="105" y="28" width="70" height="36" rx="8"/>
-                <rect x="194" y="28" width="70" height="36" rx="8"/>
-                <rect x="60" y="84" width="160" height="32" rx="8"/>
-                <path d="M86 46 H105 M175 46 H194 M140 64 V84"/>
-              </svg>
-            </div>
-            <p class="build-kicker">Build area 01</p>
-            <h3>Autonomous trading &amp; risk-guard engines</h3>
-            <p>Maker-first execution stacks with post-only routing, equity-floor circuit breakers, market isolation, and order-ID-scoped reconciliation. Offline dry-run is the default operating mode before any live venue is considered.</p>
+            <p class="build-kicker">Open source</p>
+            <h3>rise-maker-agent</h3>
+            <p>A multi-strategy perpetuals execution engine in Python: maker-first routing, deterministic risk guards, and order-ID-scoped PnL reconciliation. Offline dry-run and paper exchange only — live trading is intentionally not wired up.</p>
             <ul class="tags">
-              <li>Post-only routing</li>
-              <li>Equity floor</li>
-              <li>Fill reconciliation</li>
+              <li>67 tests</li>
+              <li>Dry-run CLI</li>
+              <li>Paper exchange</li>
             </ul>
+            <p><a href="https://github.com/ly157397/rise-maker-agent">View on GitHub</a></p>
           </article>
 
           <article class="build">
-            <div class="build-visual" aria-hidden="true">
-              <svg viewBox="0 0 280 140">
-                <circle cx="70" cy="70" r="22"/>
-                <circle cx="140" cy="42" r="18"/>
-                <circle cx="140" cy="98" r="18"/>
-                <circle cx="210" cy="70" r="22"/>
-                <path d="M90 62 L122 48 M90 78 L122 92 M158 48 L190 62 M158 92 L190 78"/>
-              </svg>
-            </div>
-            <p class="build-kicker">Build area 02</p>
-            <h3>Multi-agent automation suites</h3>
-            <p>Coordinated agent workflows for research, implementation, review, and operations. Suites are built around role separation, tool permissions, and a reviewable event log rather than a single opaque model call.</p>
+            <p class="build-kicker">Client delivery</p>
+            <h3>AI workflow automation sprint</h3>
+            <p>Lab patterns, delivered as a fixed-scope client package through Yunfei Group: lead and CRM pipelines, inbox triage, and automated reporting with human approval gates and audit logs.</p>
             <ul class="tags">
-              <li>Role separation</li>
-              <li>Tool permissions</li>
-              <li>Review loops</li>
+              <li>From $990 pilot</li>
+              <li>7–14 day sprint</li>
+              <li>EN / 中文</li>
             </ul>
+            <p><a href="https://yunfeigroup.xyz/ai-workflow-automation.html">See packages &amp; pricing</a></p>
           </article>
 
           <article class="build">
-            <div class="build-visual" aria-hidden="true">
-              <svg viewBox="0 0 280 140">
-                <rect x="24" y="22" width="232" height="96" rx="10"/>
-                <path d="M44 86 L78 62 L112 74 L148 46 L186 58 L236 38"/>
-                <circle cx="78" cy="62" r="3"/>
-                <circle cx="148" cy="46" r="3"/>
-                <circle cx="236" cy="38" r="3"/>
-              </svg>
-            </div>
-            <p class="build-kicker">Build area 03</p>
-            <h3>Real-time analytics &amp; monitoring dashboards</h3>
-            <p>Operator consoles for market state, agent activity, and risk exceptions. Dashboards are designed to show system health and decision traces, so a founder or desk can see what the stack is doing without reading raw logs.</p>
+            <p class="build-kicker">Operating principles</p>
+            <h3>Dry-run first, always</h3>
+            <p>Every system starts offline: simulated events, deterministic guards, and structured telemetry before anything touches a live environment. If a step cannot be explained, it does not ship.</p>
             <ul class="tags">
-              <li>State views</li>
-              <li>Exception alerts</li>
-              <li>Audit traces</li>
+              <li>Review gates</li>
+              <li>Audit logs</li>
+              <li>Kill switches</li>
             </ul>
+            <p><a href="#partner">Partner with the lab</a></p>
           </article>
         </div>
       </div>
@@ -425,8 +399,8 @@
     <div class="wrap footer-row">
       <p>© 2026 Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> lab.</p>
       <div class="footer-links">
-        <a href="#architecture">Architecture</a>
-        <a href="#builds">Builds</a>
+        <a href="#architecture">Tracks</a>
+        <a href="#proof">Proof</a>
         <a href="https://yunfeigroup.xyz">Yunfei Group</a>
         <a href="mailto:founder@yunfeigroup.xyz">founder@yunfeigroup.xyz</a>
       </div>
