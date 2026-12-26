@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yunfei Labs — AI Agents &amp; Quantitative Systems</title>
-  <meta name="description" content="Yunfei Labs is the AI and quantitative research lab of Yunfei Group. We design autonomous agents, quantitative execution and risk infrastructure, and real-time market intelligence systems.">
+  <meta name="description" content="The AI and quantitative research lab of Yunfei Group: autonomous agents, execution and risk infrastructure, real-time market intelligence.">
   <meta name="theme-color" content="#070b10">
   <link rel="canonical" href="https://yunfeilabs.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -22,6 +22,32 @@
   <meta name="twitter:image" content="https://yunfeilabs.com/og.png">
   <meta name="twitter:title" content="Yunfei Labs — AI Agents &amp; Quantitative Systems">
   <meta name="twitter:description" content="The AI and quantitative research lab of Yunfei Group. Autonomous agents, execution and risk infrastructure, and real-time market intelligence.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://yunfeilabs.com/#organization",
+        "name": "Yunfei Labs",
+        "url": "https://yunfeilabs.com/",
+        "email": "founder@yunfeilabs.com",
+        "logo": "https://yunfeilabs.com/favicon.svg",
+        "description": "The AI and quantitative research lab of Yunfei Group: autonomous agents, execution and risk infrastructure, and real-time market intelligence.",
+        "parentOrganization": { "@type": "Organization", "name": "Yunfei Group", "url": "https://yunfeigroup.xyz/" },
+        "sameAs": ["https://yunfeigroup.xyz/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://yunfeilabs.com/#website",
+        "url": "https://yunfeilabs.com/",
+        "name": "Yunfei Labs",
+        "publisher": { "@id": "https://yunfeilabs.com/#organization" }
+      }
+    ]
+  }
+  </script>
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -44,10 +70,12 @@
       <nav class="nav-links" aria-label="Primary">
         <a href="#architecture">Tracks</a>
         <a href="#proof">Proof</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://yunfeigroup.xyz/terms.html" target="_blank" rel="noopener">Terms (Yunfei Group)</a>
         <a href="#group">Group</a>
       </nav>
       <div class="nav-actions">
-        <a class="nav-parent" href="https://yunfeigroup.xyz">Yunfei Group</a>
+        <a class="nav-parent" href="https://yunfeigroup.xyz" target="_blank" rel="noopener">Yunfei Group</a>
         <a class="btn btn-primary btn-sm" href="#partner">Partner</a>
       </div>
     </div>
@@ -60,7 +88,7 @@
           <p class="eyebrow">
             <span class="pulse" aria-hidden="true"></span>
             Yunfei Labs · AI &amp; Quantitative Research Lab of
-            <a href="https://yunfeigroup.xyz">Yunfei Group</a>
+            <a href="https://yunfeigroup.xyz" target="_blank" rel="noopener">Yunfei Group</a>
           </p>
           <h1>AI Agents &amp; Quantitative Systems, engineered to be inspected.</h1>
           <p class="lede">
@@ -329,6 +357,7 @@
               <li>Paper exchange</li>
             </ul>
             <p><a href="#partner" data-walkthrough="rise-maker-agent">Request a walkthrough</a></p>
+            <p class="fine">Walkthrough scope: methodology and log structure only — no source code, credentials, or live accounts.</p>
           </article>
 
           <article class="build">
@@ -338,10 +367,10 @@
             <p class="build-status">Status: open for client sprints · Updated 2026-12-26</p>
             <ul class="tags">
               <li>From $990 pilot</li>
-              <li>7–14 day sprint</li>
+              <li>7–14 business-day sprint</li>
               <li>EN / 中文</li>
             </ul>
-            <p><a href="https://yunfeigroup.xyz/ai-workflow-automation.html">See packages &amp; pricing</a></p>
+            <p><a href="https://yunfeigroup.xyz/ai-workflow-automation.html" target="_blank" rel="noopener">See packages &amp; pricing</a></p>
           </article>
 
           <article class="build">
@@ -366,13 +395,13 @@
         <div>
           <p class="eyebrow">Parent company</p>
           <h2>A lab inside Yunfei Group.</h2>
-          <p>Yunfei Labs is the AI and quantitative research lab of <a href="https://yunfeigroup.xyz">Yunfei Group</a>. The group site covers the broader engineering identity; this lab site is where agent systems, execution infrastructure, and market intelligence are presented as research and build work.</p>
+          <p>Yunfei Labs is the AI and quantitative research lab of <a href="https://yunfeigroup.xyz" target="_blank" rel="noopener">Yunfei Group</a>. The group site covers the broader engineering identity; this lab site is where agent systems, execution infrastructure, and market intelligence are presented as research and build work.</p>
         </div>
         <div class="group-card">
           <p class="group-label">Yunfei Group</p>
           <p class="group-url">yunfeigroup.xyz</p>
           <p>Autonomous quantitative systems and AI execution agents, operated as the parent engineering company.</p>
-          <a class="btn btn-ghost" href="https://yunfeigroup.xyz">Open Yunfei Group</a>
+          <a class="btn btn-ghost" href="https://yunfeigroup.xyz" target="_blank" rel="noopener">Open Yunfei Group</a>
         </div>
       </div>
     </section>
@@ -415,6 +444,7 @@
               <button class="btn btn-ghost" type="button" id="copy-email">Copy email</button>
             </div>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="fine">Your name, email, and message are delivered to our inbox via FormSubmit and used only to reply to your inquiry. See our <a href="privacy.html">Privacy Policy</a>.</p>
           </form>
           <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         </div>
@@ -424,11 +454,11 @@
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <p>© 2026 Yunfei Labs · A <a href="https://yunfeigroup.xyz">Yunfei Group</a> lab.</p>
+      <p>© 2026 Yunfei Labs · A <a href="https://yunfeigroup.xyz" target="_blank" rel="noopener">Yunfei Group</a> lab.</p>
       <div class="footer-links">
         <a href="#architecture">Tracks</a>
         <a href="#proof">Proof</a>
-        <a href="https://yunfeigroup.xyz">Yunfei Group</a>
+        <a href="https://yunfeigroup.xyz" target="_blank" rel="noopener">Yunfei Group</a>
         <span class="email-text">founder@yunfeilabs.com</span>
       </div>
     </div>

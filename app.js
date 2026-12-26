@@ -65,9 +65,9 @@
     var preview = document.getElementById("inquiry-preview");
     var copyBtn = document.getElementById("copy-email");
     var status = document.getElementById("copy-status");
-    if (!preview) return;
 
     function refresh() {
+      if (!preview) return;
       var tracks = selectedTracks();
       preview.textContent = tracks.length
         ? "Selected · " + tracks.join(" · ")
@@ -164,6 +164,11 @@
         }).then(function () {
           if (fstatus) { fstatus.className = "form-status is-ok"; fstatus.textContent = "Inquiry sent. We reply from " + EMAIL + "."; }
           form.reset();
+          pills.forEach(function (pill) {
+            pill.setAttribute("aria-pressed", "false");
+            pill.classList.remove("is-active");
+          });
+          refresh();
         }).catch(function () {
           if (fstatus) { fstatus.className = "form-status is-error"; fstatus.textContent = "Sending failed. Please email " + EMAIL + " directly, or use the Copy email button."; }
         }).finally(function () {
@@ -180,7 +185,7 @@
           pill.classList.toggle("is-active", on);
         });
         var msg = document.getElementById("inquiry-message");
-        if (msg && !msg.value) msg.value = "I would like a walkthrough of rise-maker-agent. ";
+        if (msg && !msg.value) msg.value = "I would like a walkthrough of rise-maker-agent (methodology and log structure). ";
         refresh();
       });
     });
@@ -196,13 +201,15 @@
     area.style.left = "-9999px";
     document.body.appendChild(area);
     area.select();
-    try {
-      document.execCommand("copy");
-    } catch (err) {
-      /* ignore */
-    }
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
     document.body.removeChild(area);
-    done();
+    if (ok) {
+      done();
+    } else {
+      var status = document.getElementById("copy-status");
+      if (status) status.textContent = text;
+    }
   }
 
   function setupTelemetry() {
@@ -219,8 +226,9 @@
       ["telemetry", "event persisted · architectural preview"],
     ];
     var index = 0;
+    var timer = null;
 
-    window.setInterval(function () {
+    function tick() {
       index = (index + 1) % events.length;
       var item = document.createElement("li");
       var key = document.createElement("span");
@@ -232,7 +240,18 @@
       while (log.children.length > 4) {
         log.removeChild(log.firstElementChild);
       }
-    }, 2400);
+    }
+
+    function start() {
+      if (!timer && !document.hidden) timer = window.setInterval(tick, 2400);
+    }
+    function stop() {
+      if (timer) { window.clearInterval(timer); timer = null; }
+    }
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) stop(); else start();
+    });
+    start();
   }
 
   ready(function () {

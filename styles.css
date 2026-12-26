@@ -43,8 +43,7 @@ body {
 }
 
 .bg-grid,
-.bg-glow,
-.bg-scan {
+.bg-glow {
   pointer-events: none;
   position: fixed;
   inset: 0;
@@ -68,13 +67,6 @@ body {
   background: radial-gradient(640px 360px at 100% 8%, rgba(155, 183, 255, 0.12), transparent 58%);
 }
 
-.bg-scan {
-  background: linear-gradient(180deg, transparent, rgba(110, 231, 216, 0.035), transparent);
-  background-size: 100% 220px;
-  animation: scan 9s linear infinite;
-  opacity: 0.7;
-}
-
 @keyframes grid-drift {
   from { background-position: 0 0, 0 0; }
   to { background-position: 44px 44px, 44px 44px; }
@@ -94,7 +86,7 @@ img { max-width: 100%; display: block; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-code, pre, .mono { font-family: var(--mono); }
+code, pre { font-family: var(--mono); }
 
 .skip {
   position: absolute;
@@ -195,7 +187,9 @@ code, pre, .mono { font-family: var(--mono); }
 .btn:hover { text-decoration: none; transform: translateY(-1px); }
 .btn:focus-visible,
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -546,27 +540,6 @@ h3 { font-size: 1.18rem; font-weight: 650; }
 .build h3 { margin-top: 4px; }
 .build > p { color: var(--muted); margin: 12px 0 0; }
 
-.build-visual {
-  height: 132px;
-  margin-bottom: 16px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: #0b1219;
-  display: grid;
-  place-items: center;
-}
-.build-visual svg { width: 88%; height: auto; }
-.build-visual rect,
-.build-visual circle {
-  fill: #101820;
-  stroke: rgba(155, 183, 255, 0.4);
-}
-.build-visual path {
-  fill: none;
-  stroke: var(--accent);
-  stroke-width: 1.6;
-}
-
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -784,7 +757,6 @@ h3 { font-size: 1.18rem; font-weight: 650; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .bg-grid,
-  .bg-scan,
   .pulse,
   .arch-svg .wire,
   .arch-svg .packet,

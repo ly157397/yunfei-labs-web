@@ -9,8 +9,10 @@ This repository is a static site published from the root of the `main` branch wi
 ## Contents
 
 - `index.html` — site markup
+- `privacy.html` — privacy policy (form/FormSubmit disclosure)
+- `404.html` — branded not-found page (noindex)
 - `styles.css` — styles, no external CDN
-- `app.js` — capability switcher, inquiry pills, and email copy
+- `app.js` — capability switcher, inquiry pills, form validation + FormSubmit submission, email copy, telemetry
 - `favicon.svg` — YL monogram
 - `CNAME` — custom domain
 - `robots.txt` — crawler rules
