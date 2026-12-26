@@ -59,40 +59,16 @@
       });
   }
 
-  function buildMailto(tracks) {
-    var subject = tracks.length
-      ? "Yunfei Labs inquiry — " + tracks.join(", ")
-      : "Yunfei Labs inquiry";
-    var body = [
-      "Hello Yunfei Labs,",
-      "",
-      "I would like to discuss a lab partnership.",
-      tracks.length ? "Tracks: " + tracks.join(", ") : "Tracks: general inquiry",
-      "",
-      "Project context:",
-      "",
-    ].join("\n");
-    return (
-      "mailto:" +
-      EMAIL +
-      "?subject=" +
-      encodeURIComponent(subject) +
-      "&body=" +
-      encodeURIComponent(body)
-    );
-  }
 
   function setupInquiry() {
     var pills = Array.prototype.slice.call(document.querySelectorAll(".pill"));
-    var mail = document.getElementById("inquiry-mail");
     var preview = document.getElementById("inquiry-preview");
     var copyBtn = document.getElementById("copy-email");
     var status = document.getElementById("copy-status");
-    if (!mail || !preview) return;
+    if (!preview) return;
 
     function refresh() {
       var tracks = selectedTracks();
-      mail.setAttribute("href", buildMailto(tracks));
       preview.textContent = tracks.length
         ? "Selected · " + tracks.join(" · ")
         : "No track selected · general lab inquiry";
@@ -189,12 +165,25 @@
           if (fstatus) { fstatus.className = "form-status is-ok"; fstatus.textContent = "Inquiry sent. We reply from " + EMAIL + "."; }
           form.reset();
         }).catch(function () {
-          if (fstatus) { fstatus.className = "form-status is-error"; fstatus.textContent = "Sending failed. Please email " + EMAIL + " directly, or use Copy email / Open email draft."; }
+          if (fstatus) { fstatus.className = "form-status is-error"; fstatus.textContent = "Sending failed. Please email " + EMAIL + " directly, or use the Copy email button."; }
         }).finally(function () {
           if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Send inquiry"; }
         });
       });
     }
+
+    document.querySelectorAll("[data-walkthrough]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        pills.forEach(function (pill) {
+          var on = pill.getAttribute("data-track") === "Quant Execution";
+          pill.setAttribute("aria-pressed", on ? "true" : "false");
+          pill.classList.toggle("is-active", on);
+        });
+        var msg = document.getElementById("inquiry-message");
+        if (msg && !msg.value) msg.value = "I would like a walkthrough of rise-maker-agent. ";
+        refresh();
+      });
+    });
 
     refresh();
   }
