@@ -739,6 +739,7 @@ h3 { font-size: 1.18rem; font-weight: 650; }
     white-space: nowrap;
   }
   .nav-actions { gap: 8px; }
+  .nav-actions .btn-sm { min-height: 44px; padding-top: 0; padding-bottom: 0; }
   .hero { padding: 36px 0 32px; }
   .eyebrow { display: flex; }
   .section { padding: 64px 0; }
@@ -804,3 +805,7 @@ h3 { font-size: 1.18rem; font-weight: 650; }
   margin: 14px 0 0;
 }
 .method-note { color: var(--muted); margin: 14px 0 0; font-size: 0.96rem; }
+
+@media (max-width: 420px) {
+  .brand-text em { display: none; }
+}
