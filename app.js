@@ -152,16 +152,21 @@
           _captcha: "false",
           _honey: val("inquiry-honey")
         };
+        if (val("inquiry-honey")) return;
         if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = "Sending…"; }
         if (fstatus) { fstatus.className = "form-status"; fstatus.textContent = "Sending your inquiry…"; }
+        var controller = ("AbortController" in window) ? new AbortController() : null;
+        var timeoutId = controller ? window.setTimeout(function () { controller.abort(); }, 12000) : null;
         fetch("https://formsubmit.co/ajax/" + EMAIL, {
           method: "POST",
           headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify(payload)
+          body: JSON.stringify(payload),
+          signal: controller ? controller.signal : undefined
         }).then(function (res) {
           if (!res.ok) throw new Error("HTTP " + res.status);
           return res.json();
-        }).then(function () {
+        }).then(function (data) {
+          if (data && String(data.success).toLowerCase() === "false") throw new Error("FormSubmit rejected");
           if (fstatus) { fstatus.className = "form-status is-ok"; fstatus.textContent = "Inquiry sent. We reply from " + EMAIL + "."; }
           form.reset();
           pills.forEach(function (pill) {
@@ -172,6 +177,7 @@
         }).catch(function () {
           if (fstatus) { fstatus.className = "form-status is-error"; fstatus.textContent = "Sending failed. Please email " + EMAIL + " directly, or use the Copy email button."; }
         }).finally(function () {
+          if (timeoutId) window.clearTimeout(timeoutId);
           if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "Send inquiry"; }
         });
       });
